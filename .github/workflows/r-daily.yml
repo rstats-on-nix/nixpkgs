@@ -94,6 +94,19 @@ jobs:
             git cherry-pick --abort
           fi
 
+      - name: Cherry-pick sklearn2pmml PR
+        run: |
+          set -e
+          # Fetch the PR from upstream
+          git fetch upstream pull/597824/head:pr-597824
+          # Try cherry-pick
+          if git cherry-pick pr-597824; then
+            echo "Cherry-pick successful"
+          else
+            echo "Cherry-pick failed, aborting"
+            git cherry-pick --abort
+          fi
+
       - name: Cherry-pick jmmpl_evaluator
         run: |
           set -e
@@ -214,10 +227,14 @@ jobs:
         run: |
           wget https://raw.githubusercontent.com/rstats-on-nix/nixpkgs/r-daily/bioc_devel.patch
 
-      - name: Update R to 4.6.2 until merged in master
+      - name: Update Bioc to 3.24 until merged in master
         run: |
-          sed -i 's|hash = "sha256-TabmHSwKrF8UoufkMstfzCae/oPaQpMFC6fwPf9OLPQ=";|hash = "sha256-wpcED2OSsdrG5cDrOYQiz9rt9UCuIgXtua0NEMsQ7gA=";|' pkgs/by-name/r/R/package.nix
-          sed -i 's|version = "4.6.1";|version = "4.6.2";|' pkgs/by-name/r/R/package.nix
+          sed -i 's|"biocVersion": "3.23"|"biocVersion": "3.24"|' pkgs/development/r-modules/bioc-packages.json pkgs/development/r-modules/bioc-annotation-packages.json pkgs/development/r-modules/bioc-experiment-packages.json
+
+      #- name: Update R to 4.6.2 until merged in master
+      #  run: |
+      #    sed -i 's|hash = "sha256-TabmHSwKrF8UoufkMstfzCae/oPaQpMFC6fwPf9OLPQ=";|hash = "sha256-wpcED2OSsdrG5cDrOYQiz9rt9UCuIgXtua0NEMsQ7gA=";|' pkgs/by-name/r/R/package.nix
+      #    sed -i 's|version = "4.6.1";|version = "4.6.2";|' pkgs/by-name/r/R/package.nix
 
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@main
