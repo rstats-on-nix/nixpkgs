@@ -68,19 +68,7 @@ jobs:
             git cherry-pick --abort
           fi
 
-      - name: Cherry-pick sf terra and vapour 3n darwin fixes
-        run: |
-          set -e
-          # Fetch the PR from upstream
-          git fetch upstream pull/588575/head:pr-588575
-          # Try cherry-pick
-          if git cherry-pick 77edbfd3915ce1adaeecbf8adb14cec6926054b5 e83fcf302b04ce6a0b1885ae999a8f21d5379508 8d87cd2fca54827de9dec0ed1863d2402caf6c87; then
-            echo "Cherry-pick successful"
-          else
-            echo "Cherry-pick failed, aborting"
-            git cherry-pick --abort
-          fi
-   
+  
       - name: Cherry-pick jpmml-statsmodels PR
         run: |
           set -e
@@ -133,31 +121,6 @@ jobs:
             git cherry-pick --abort
           fi
 
-      - name: Cherry-pick arrow update
-        run: |
-          set -e
-          # Fetch the PR from upstream
-          git fetch upstream pull/524340/head:pr-524340
-          # Try cherry-pick
-          if git cherry-pick pr-524340; then
-            echo "Cherry-pick successful"
-          else
-            echo "Cherry-pick failed, aborting"
-            git cherry-pick --abort
-          fi
-
-      - name: Cherry-pick gdal update
-        run: |
-          set -e
-          # Fetch the PR from upstream
-          git fetch upstream pull/518799/head:pr-518799
-          # Try cherry-pick
-          if git cherry-pick pr-518799; then
-            echo "Cherry-pick successful"
-          else
-            echo "Cherry-pick failed, aborting"
-            git cherry-pick --abort
-          fi
 
      # - name: Cherry-pick quartodoc and dependencies
      #   run: |
@@ -227,9 +190,9 @@ jobs:
         run: |
           wget https://raw.githubusercontent.com/rstats-on-nix/nixpkgs/r-daily/bioc_devel.patch
 
-      - name: Update Bioc to 3.24 until merged in master
-        run: |
-          sed -i 's|"biocVersion": "3.23"|"biocVersion": "3.24"|' pkgs/development/r-modules/bioc-packages.json pkgs/development/r-modules/bioc-annotation-packages.json pkgs/development/r-modules/bioc-experiment-packages.json
+    #  - name: Update Bioc to 3.24 until merged in master
+    #    run: |
+    #      sed -i 's|"biocVersion": "3.23"|"biocVersion": "3.24"|' pkgs/development/r-modules/bioc-packages.json pkgs/development/r-modules/bioc-annotation-packages.json pkgs/development/r-modules/bioc-experiment-packages.json
 
       #- name: Update R to 4.6.2 until merged in master
       #  run: |
