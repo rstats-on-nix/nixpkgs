@@ -285,9 +285,9 @@
     },
     "AnVIL": {
       "name": "AnVIL",
-      "version": "1.25.4",
+      "version": "1.26.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "06i7i2gismbbvnmyq22lixg4imzlnizm2ybfy338fg20hy6h8gaw",
+      "sha256": "0d3lbqwp8cmjyhlh1bvi4n3mccri9dv1q2z8n6v3s73ri54r2dnk",
       "depends": ["AnVILBase", "BiocBaseUtils", "DT", "GCPtools", "digest", "dplyr", "futile_logger", "htmltools", "httr", "jsonlite", "keyring", "miniUI", "rapiclient", "shiny", "tibble", "yaml"]
     },
     "AnVILAz": {
@@ -376,16 +376,16 @@
     },
     "AnnotationHub": {
       "name": "AnnotationHub",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0vfkwpv4027drffmqc36djbci6igq5r25wmq8h93mrxfzvyaly00",
+      "sha256": "1nw7pk8pw487ym5p64kh96yl7b77vk0n1ix6b7fg6djwirqy86ps",
       "depends": ["AnnotationDbi", "BiocBaseUtils", "BiocFileCache", "BiocGenerics", "BiocManager", "BiocVersion", "RSQLite", "S4Vectors", "curl", "dplyr", "httr2", "rappdirs", "yaml"]
     },
     "AnnotationHubData": {
       "name": "AnnotationHubData",
-      "version": "1.43.1",
+      "version": "1.44.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0jjdwm5rh32dbf7z3hfa77jax2g7vzm7mb9nfqcv2fzyaafnw0jz",
+      "sha256": "0kl8jgih6x9b00hbfc67vgq2npdiarwprsv1zsg2q765n4k7ga2d",
       "depends": ["AnnotationDbi", "AnnotationForge", "AnnotationHub", "Biobase", "BiocCheck", "BiocGenerics", "BiocManager", "Biostrings", "DBI", "GenomeInfoDb", "GenomicFeatures", "GenomicRanges", "IRanges", "OrganismDbi", "RCurl", "RSQLite", "Rsamtools", "S4Vectors", "Seqinfo", "XML", "biocViews", "futile_logger", "graph", "jsonlite", "rtracklayer"]
     },
     "ArrayExpress": {
@@ -670,9 +670,9 @@
     },
     "BgeeDB": {
       "name": "BgeeDB",
-      "version": "2.40.0",
+      "version": "2.40.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "17bz9wnyw1x8nn494sx1jfql47pc8j47wf1v5ljcyld3w8zy71yk",
+      "sha256": "1h5kwivbfqc1p7vj0kxhnq59i9wdb1r4q931jgxizjzqip721fif",
       "depends": ["Biobase", "HDF5Array", "RCurl", "RSQLite", "R_utils", "anndata", "bread", "curl", "data_table", "digest", "dplyr", "graph", "tidyr", "topGO", "zellkonverter"]
     },
     "BiFET": {
@@ -803,9 +803,9 @@
     },
     "BiocBuildReporter": {
       "name": "BiocBuildReporter",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "spdx": ["Apache-2.0"],
-      "sha256": "0bxw13jv9b151j4q43bqwc2wasl6ysb9cy0ds3r3pmw61mqq94z4",
+      "sha256": "18wmxaa2bb2z8l9g812skq0axymlc19s4b5rzgyp7h1ysqd3qk8z",
       "depends": ["BiocFileCache", "arrow", "dplyr"]
     },
     "BiocCheck": {
@@ -817,10 +817,10 @@
     },
     "BiocDuckDB": {
       "name": "BiocDuckDB",
-      "version": "1.0.6",
+      "version": "1.0.15",
       "spdx": ["MIT"],
-      "sha256": "0zim4hf2x6yqc5ifndhy2wlg31faiw7m21aqs7s2cacxac04s76f",
-      "depends": ["BiocBaseUtils", "BiocGenerics", "BiocParallel", "BiocSingular", "DBI", "DelayedArray", "DuckDBArray", "DuckDBDataFrame", "DuckDBGRanges", "GenomicRanges", "IRanges", "Matrix", "MatrixGenerics", "MultiAssayExperiment", "MultiAssaySpatialExperiment", "S4Vectors", "SingleCellExperiment", "SparseArray", "SummarizedExperiment", "arrow", "beachmat", "dbplyr", "dplyr", "duckdb", "jsonlite", "metapod", "scran", "scuttle"]
+      "sha256": "02906kjc1ijmxl5h6klwrjhmhnsyqs70vx3b0igrhfda9xxp5yka",
+      "depends": ["BiocBaseUtils", "BiocGenerics", "BiocParallel", "BiocSingular", "DBI", "DelayedArray", "DuckDBArray", "DuckDBDataFrame", "DuckDBGRanges", "GenomicRanges", "IRanges", "Matrix", "MatrixGenerics", "MultiAssayExperiment", "MultiAssaySpatialExperiment", "S4Vectors", "Seqinfo", "SingleCellExperiment", "SparseArray", "SummarizedExperiment", "arrow", "beachmat", "dbplyr", "dplyr", "duckdb", "jsonlite", "metapod", "scran", "scuttle"]
     },
     "BiocFHIR": {
       "name": "BiocFHIR",
@@ -866,9 +866,9 @@
     },
     "BiocMaintainerApp": {
       "name": "BiocMaintainerApp",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "11yk7zycvyvjdrar3z4b2r4mq6b99l4krd3ps3f5kq8a5dpsjd4z",
+      "sha256": "18klr1q8d19vmmrf037af5853iggdxzq7l277kh1bpf5l74vgr01",
       "depends": ["DT", "jsonlite", "shiny", "shinyjs", "shinythemes"]
     },
     "BiocNeighbors": {
@@ -880,16 +880,16 @@
     },
     "BiocParallel": {
       "name": "BiocParallel",
-      "version": "1.48.0",
-      "spdx": ["GPL-2.0-only", "GPL-3.0-only", "BSL-1.0"],
-      "sha256": "0hd2jla68v2hldwlzamfhifbb3arscspz0bnza32dlmihzd9dc2w",
+      "version": "1.48.1",
+      "spdx": ["GPL-2.0-only", "GPL-3.0-only"],
+      "sha256": "02i5329wjzbzzwj7ykjrir8a899clm37xys55hq4q4fjmn7mvnwk",
       "depends": ["BH", "codetools", "cpp11", "futile_logger", "snow"]
     },
     "BiocPkgDash": {
       "name": "BiocPkgDash",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "17q3xdzrqzrr51b2nyqkm8nn69jbwgd22a52lw45mj0kcqqlxmr4",
+      "sha256": "0x4z7smr2c71gvybhaznlcvac6gwwfx3618xycw30vcwh6vzgvzm",
       "depends": ["BiocBaseUtils", "BiocManager", "BiocPkgTools", "DT", "bsicons", "bslib", "dplyr", "ggplot2", "gh", "htmlwidgets", "plotly", "rmarkdown", "shiny", "shinybiocloader", "shinyjs", "tibble", "tidyr", "whisker", "yaml"]
     },
     "BiocPkgTools": {
@@ -898,6 +898,13 @@
       "spdx": ["MIT"],
       "sha256": "118qnrkn4jixjyvig2w52wh6b7171q10p7chgnkc9ql1adbpjyr3",
       "depends": ["BiocFileCache", "BiocManager", "DT", "RBGL", "biocViews", "curl", "dplyr", "gh", "glue", "graph", "htmltools", "htmlwidgets", "httr2", "igraph", "jsonlite", "lubridate", "purrr", "readr", "rlang", "rvest", "stringr", "tibble", "tidyr", "xml2", "yaml"]
+    },
+    "BiocSet": {
+      "name": "BiocSet",
+      "version": "1.28.1",
+      "spdx": ["Artistic-2.0"],
+      "sha256": "0xykipk0psd6gf6b9zab9g4rnplvwwjakvmsb2s5ncahq1m2d9nf",
+      "depends": ["AnnotationDbi", "BiocIO", "KEGGREST", "S4Vectors", "dplyr", "ontologyIndex", "plyr", "rlang", "tibble", "tidyr"]
     },
     "BiocSingular": {
       "name": "BiocSingular",
@@ -1650,9 +1657,9 @@
     },
     "Chromatograms": {
       "name": "Chromatograms",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1ch10wx62qw7s0pk8mbbrj9n1slxxnmgxi31hb4nlpywfpj3pmsa",
+      "sha256": "06yygcp38c51a8wmrf24yc0mqxp1bx33s9vhn5skx76gv9z68nwk",
       "depends": ["BiocParallel", "MsCoreUtils", "ProtGenerics", "S4Vectors", "Spectra", "data_table", "ggplot2"]
     },
     "CircSeqAlignTk": {
@@ -2021,9 +2028,9 @@
     },
     "DESeq2": {
       "name": "DESeq2",
-      "version": "1.54.1",
+      "version": "1.54.2",
       "spdx": ["LGPL-3.0-only"],
-      "sha256": "0pslja9rc1531qvf9kwpgvg15fq78ciqrfp80krc13n8gzjmv8bq",
+      "sha256": "0vjm6ln0p7lh48kd16j2mvzylrlgnqbv58ks753wzb1a9sbnd5wz",
       "depends": ["Biobase", "BiocGenerics", "BiocParallel", "GenomicRanges", "IRanges", "MatrixGenerics", "Rcpp", "RcppArmadillo", "S4Vectors", "SummarizedExperiment", "ggplot2", "locfit", "matrixStats"]
     },
     "DESpace": {
@@ -2252,10 +2259,10 @@
     },
     "DeconvoBuddies": {
       "name": "DeconvoBuddies",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1bpic9wjpxz8m693a3aycndhhjxx85bq0wm5j5dpz770ig51426f",
-      "depends": ["AnnotationHub", "BiocFileCache", "BiocParallel", "DelayedMatrixStats", "ExperimentHub", "MatrixGenerics", "S4Vectors", "SingleCellExperiment", "SummarizedExperiment", "dplyr", "ggplot2", "ggrepel", "purrr", "rafalib", "reshape2", "scran", "spatialLIBD", "stringr", "tibble"]
+      "sha256": "0wvhgpkmwbrnm6z1c32q0816g9flg40z1w0vrnaqjayq4lr8ch7i",
+      "depends": ["AnnotationHub", "BiocFileCache", "BiocParallel", "DelayedMatrixStats", "ExperimentHub", "MatrixGenerics", "S4Vectors", "SingleCellExperiment", "SummarizedExperiment", "cli", "dplyr", "ggplot2", "ggrepel", "purrr", "rafalib", "reshape2", "rlang", "scuttle", "spatialLIBD", "stringr", "tibble"]
     },
     "DeeDeeExperiment": {
       "name": "DeeDeeExperiment",
@@ -2441,30 +2448,30 @@
     },
     "DuckDBArray": {
       "name": "DuckDBArray",
-      "version": "1.0.5",
+      "version": "1.0.11",
       "spdx": ["MIT"],
-      "sha256": "05n5afgdzv4s4frm3cdka8vfdd04hyrmq85vv9zi4cdkl2ycni54",
+      "sha256": "12fyv665rwh2vqkvb8gnssakyyy3gf0w4hyin248z0cxiwgsnm21",
       "depends": ["BiocGenerics", "DBI", "DelayedArray", "DuckDBDataFrame", "IRanges", "Matrix", "MatrixGenerics", "S4Arrays", "S4Vectors", "SparseArray", "arrow", "dbplyr", "dplyr"]
     },
     "DuckDBDataFrame": {
       "name": "DuckDBDataFrame",
-      "version": "1.0.7",
+      "version": "1.0.18",
       "spdx": ["MIT"],
-      "sha256": "08186kliwrrwsiz7c2rpi3rdc5q0azxh0ss7r2bk1b75yxqx7bs6",
+      "sha256": "09is5pvsbgw7wnh2im1lm2y5g7cf56nl17c30nv1ag1nwh4pd6d1",
       "depends": ["BiocGenerics", "DBI", "DelayedArray", "IRanges", "Matrix", "S4Arrays", "S4Vectors", "SparseArray", "arrow", "bit64", "dbplyr", "dplyr", "duckdb", "rlang", "tibble"]
     },
     "DuckDBGRanges": {
       "name": "DuckDBGRanges",
-      "version": "1.0.0",
+      "version": "1.0.5",
       "spdx": ["MIT"],
-      "sha256": "0p1d9p7ypryqmqilzmyhn6dav5r0ykmgj20l8vwjw4aan3981fny",
+      "sha256": "1wsmwknaar71vw3qpsw802800bx7c3z6vfzvzi50c18jpl2y733g",
       "depends": ["BiocGenerics", "DBI", "DelayedArray", "DuckDBDataFrame", "GenomicRanges", "IRanges", "S4Vectors", "Seqinfo", "bit64", "dbplyr", "dplyr"]
     },
     "DuckDBSpatial": {
       "name": "DuckDBSpatial",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "spdx": ["MIT"],
-      "sha256": "0q11manc866jyj6m7lb0szwp6c2pkkdzq8nni4ic1fn6md6kjycv",
+      "sha256": "1qwgclb2b4y6w3ir2s4n01y0v1z49hpswvhhvy2csbkm5kwg05mr",
       "depends": ["BiocGenerics", "DBI", "DuckDBDataFrame", "S4Vectors", "dbplyr", "dplyr", "sf", "wk"]
     },
     "Dune": {
@@ -2525,9 +2532,9 @@
     },
     "ECLIPSE": {
       "name": "ECLIPSE",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "1zjac5aqwxgck58a8x3ag4yr5l6710nd9x4ghjgqmwapshvi9nrj",
+      "sha256": "1smiglixz2i4kn10p3bgaxfrxyrqmqx28kqd8g3400yd4k5hmzkn",
       "depends": ["VDJdive", "dplyr", "ggplot2", "magrittr", "rlang", "scRepertoire", "stringr", "tidyr", "tidyselect"]
     },
     "EDASeq": {
@@ -3204,9 +3211,9 @@
     },
     "GSVA": {
       "name": "GSVA",
-      "version": "3.0.4",
+      "version": "3.0.11",
       "spdx": ["Artistic-2.0"],
-      "sha256": "13kzxhdrs3npnyxip7g89rb9hwdgil2jd6r55vvlwx1i811s999i",
+      "sha256": "0wdrgy2mby9i6ig39g5gw7isqbxy35c5wq373frzbrisbwnwm2id",
       "depends": ["AnnotationDbi", "Biobase", "BiocGenerics", "BiocParallel", "DelayedArray", "DelayedMatrixStats", "GSEABase", "HDF5Array", "IRanges", "Matrix", "MatrixGenerics", "S4Arrays", "S4Vectors", "SingleCellExperiment", "SparseArray", "SpatialExperiment", "SummarizedExperiment", "annotate", "cli", "memuse", "rhdf5", "sparseMatrixStats"]
     },
     "GSgalgoR": {
@@ -3568,9 +3575,9 @@
     },
     "HDF5Array": {
       "name": "HDF5Array",
-      "version": "1.41.6",
+      "version": "1.42.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1361bqdzkdj75k4klzcris9d0bzc11k1dx8lqancpk2zabis4ihx",
+      "sha256": "1sbh702i1aniz4misjqalahjgim5zmh1h0ah1jnb1dbpmh07r34f",
       "depends": ["BiocGenerics", "DelayedArray", "IRanges", "Matrix", "S4Arrays", "S4Vectors", "SparseArray", "h5mread", "rhdf5"]
     },
     "HDTD": {
@@ -3736,9 +3743,9 @@
     },
     "HiCExperiment": {
       "name": "HiCExperiment",
-      "version": "1.13.1",
+      "version": "1.14.0",
       "spdx": ["MIT"],
-      "sha256": "12h2yqfwg08awfdkw6yrcfxq4flm1vjjp6wqky2rpj4ky2pq4ly8",
+      "sha256": "13whbpca96zi2d8j44232b38ihl49nyp659madpyiwwaj98x0rj4",
       "depends": ["BiocGenerics", "BiocIO", "BiocParallel", "GenomicRanges", "IRanges", "InteractionSet", "Matrix", "S4Vectors", "Seqinfo", "dplyr", "rhdf5", "strawr", "vroom"]
     },
     "HiCParser": {
@@ -3771,9 +3778,9 @@
     },
     "HiContacts": {
       "name": "HiContacts",
-      "version": "1.15.3",
+      "version": "1.16.0",
       "spdx": ["MIT"],
-      "sha256": "058n51n5hrj0rxy2v5c7q963xsm1ngpxjp95l5xbjddp9z95vgr9",
+      "sha256": "1rn27099rjlq35p4lpvrq5gablvz270n07nfal18qjk9qn8s5fbq",
       "depends": ["BiocGenerics", "BiocIO", "BiocParallel", "GenomeInfoDb", "GenomicRanges", "HiCExperiment", "IRanges", "InteractionSet", "Matrix", "RSpectra", "S4Vectors", "SummarizedExperiment", "dplyr", "ggplot2", "ggrastr", "readr", "scales", "stringr", "tibble", "tidyr"]
     },
     "HiCool": {
@@ -3792,9 +3799,9 @@
     },
     "HiSpaR": {
       "name": "HiSpaR",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "spdx": ["MIT"],
-      "sha256": "1s956x6jf7bv3h2ssafnv15bmig4yxzi2nlpjzl58ag4cvg5gsha",
+      "sha256": "0j4fipy8dndqllh1d2f8ap65r6ry2di445dnvs358xcq30mh8qpc",
       "depends": ["HiCExperiment", "Matrix", "Rcpp", "RcppArmadillo"]
     },
     "HiTC": {
@@ -4639,9 +4646,9 @@
     },
     "MRCCC": {
       "name": "MRCCC",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "spdx": ["MIT"],
-      "sha256": "0fk913556hbicj9a2qvk0nw78xazznhkvw1j03pa6yz4njn465va",
+      "sha256": "0mnik9qwiqhl8xgnhj3by4s0q1gri3pbn6x520czvmbr8ddaz0mi",
       "depends": ["BiocParallel", "GenomicRanges", "IRanges", "Rcpp", "RcppArmadillo", "S4Vectors", "SummarizedExperiment", "ggplot2", "withr"]
     },
     "MRManalyzeR": {
@@ -4835,9 +4842,9 @@
     },
     "MatrixRider": {
       "name": "MatrixRider",
-      "version": "1.46.0",
+      "version": "1.46.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "141rrhbvn97nkyq073fmainrwd539iy1w0ijzj7izaifigc9s143",
+      "sha256": "0v2nrblys53j0rlm5m7wzcl57ycap84q9xayrrmaam9wcnhj0m5c",
       "depends": ["Biostrings", "IRanges", "S4Vectors", "TFBSTools", "XVector"]
     },
     "MeLSI": {
@@ -5136,10 +5143,10 @@
     },
     "MsBackendMetaboLights": {
       "name": "MsBackendMetaboLights",
-      "version": "1.7.7",
+      "version": "1.8.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1kgzksn4kxwjfcj8lqxvnjcgj08pgjl5k0w3sk76yqadjgy7b70d",
-      "depends": ["BiocFileCache", "MsCoreUtils", "ProtGenerics", "S4Vectors", "Spectra", "curl", "progress"]
+      "sha256": "1zw74rmxyrd5kplwb4c1dn58ygz37p28l3ja83rc0k3mqhdawl35",
+      "depends": ["BiocFileCache", "MsCoreUtils", "ProtGenerics", "S4Vectors", "Spectra", "curl"]
     },
     "MsBackendMetabolomicsWorkbench": {
       "name": "MsBackendMetabolomicsWorkbench",
@@ -5199,9 +5206,9 @@
     },
     "MsExperiment": {
       "name": "MsExperiment",
-      "version": "1.16.0",
+      "version": "1.16.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "12ii1hvp1ghbx8ksqh6vamvzxwpzssiqsrkyk8plmrdnq2dnh3ip",
+      "sha256": "10wvykc43691la83f7mahpkg95bfl83ci39cwazgk0l4dvwqn366",
       "depends": ["BiocGenerics", "DBI", "IRanges", "ProtGenerics", "QFeatures", "S4Vectors", "Spectra", "SummarizedExperiment"]
     },
     "MsFeatures": {
@@ -5241,16 +5248,16 @@
     },
     "MultiAssayExperiment": {
       "name": "MultiAssayExperiment",
-      "version": "1.40.0",
+      "version": "1.40.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "14sd0q4h5pf1n32k1q9xvhapmhs8643g52hhq198nxhijh7c6j0g",
+      "sha256": "08plv3nc6gq0jmdwa8y454j8ajn7xbgy54zm0z56zxlb0sv00j7y",
       "depends": ["Biobase", "BiocBaseUtils", "BiocGenerics", "DelayedArray", "GenomicRanges", "IRanges", "MatrixGenerics", "S4Vectors", "SummarizedExperiment", "tidyr"]
     },
     "MultiAssaySpatialExperiment": {
       "name": "MultiAssaySpatialExperiment",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "spdx": ["MIT"],
-      "sha256": "056rs3l4hl7islqxaan8ywbh938ns36a2pcxlzxl640ab1rqr99d",
+      "sha256": "0dlfrxhwmwm4c20yycjfnc54qdllxm7h4314ms9lifx2fjlcqkmb",
       "depends": ["BiocGenerics", "BiocParallel", "MatrixGenerics", "MultiAssayExperiment", "S4Vectors", "SingleCellExperiment", "SpatialExperiment", "SummarizedExperiment", "sf"]
     },
     "MultiBaC": {
@@ -5633,9 +5640,9 @@
     },
     "OrganismDbi": {
       "name": "OrganismDbi",
-      "version": "1.55.1",
+      "version": "1.56.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "00j375mpqmi7lqib2mvx723p5sncmkwhcsgi4f3hzdhg6214q9md",
+      "sha256": "12b8lm19bc2rxljfa7rwr4qwgy7mzcjgiylhdrnk4sqr9rricmz1",
       "depends": ["AnnotationDbi", "Biobase", "BiocGenerics", "BiocManager", "DBI", "GenomicFeatures", "GenomicRanges", "IRanges", "RBGL", "S4Vectors", "Seqinfo", "graph"]
     },
     "Oscope": {
@@ -6186,16 +6193,16 @@
     },
     "RBPEqBind": {
       "name": "RBPEqBind",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "089qmrfriisazpxbid4xjcvhlzr961xzh6sqxiv948f84y18s5qq",
+      "sha256": "09x1av3s5vkic7bmj5y9li5sb0c87ca4kspkcxrn3ij7kcwslz7s",
       "depends": ["Biostrings", "GenomicRanges", "IRanges", "S4Vectors", "SummarizedExperiment", "data_table", "future_apply", "ggplot2", "jsonlite", "rtracklayer"]
     },
     "RBPSpecificity": {
       "name": "RBPSpecificity",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "1kr8pi7xxs6w58z1r674gzv9sy9f5jgkq62c4mhcrviwpi31w9mr",
+      "sha256": "18n5zraf0ijakbgcz0w91bi01vsm9z3ginrz324jjdxhsh970d23",
       "depends": ["BSgenome", "Biostrings", "GenomeInfoDb", "GenomicRanges", "S4Vectors", "ggplot2", "reshape2"]
     },
     "RBedMethyl": {
@@ -6669,9 +6676,9 @@
     },
     "RbowtieCuda": {
       "name": "RbowtieCuda",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "spdx": ["BSD-3-Clause"],
-      "sha256": "0riwx0db30d2mrd68yqfzlbgaaxhif8pvyxdfpcghlffmrpw2v9s",
+      "sha256": "0gjfscsq3babbqlanxpj013hmbk7pi92rn0385fd4gi37zkqbqpx",
       "depends": []
     },
     "Rbwa": {
@@ -6771,6 +6778,13 @@
       "spdx": ["GPL-3.0-only"],
       "sha256": "0xlzinz671hlalcpn1p6rl79ffa1y2s4gqrfaf15wn39kxhx9jj3",
       "depends": ["BiocGenerics", "BiocParallel", "RColorBrewer", "S4Vectors", "SummarizedExperiment", "WGCNA", "biomaRt", "car", "clusterProfiler", "ggplot2", "ica", "lme4", "lmerTest", "moments", "msigdbr", "patchwork", "pheatmap"]
+    },
+    "RegEnrich": {
+      "name": "RegEnrich",
+      "version": "1.24.0",
+      "spdx": ["GPL-2.0-only", "GPL-3.0-only"],
+      "sha256": "1bl369lwphkf5hnd25h4dhrr22gn3kms3fdd2bw8r9z6mhlgkapj",
+      "depends": ["BiocParallel", "BiocSet", "BiocStyle", "DESeq2", "DOSE", "S4Vectors", "SummarizedExperiment", "WGCNA", "dplyr", "enrichit", "fgsea", "ggplot2", "gson", "limma", "magrittr", "qvalue", "randomForest", "reshape2", "tibble"]
     },
     "Rega": {
       "name": "Rega",
@@ -6886,9 +6900,9 @@
     },
     "RmzTabM": {
       "name": "RmzTabM",
-      "version": "1.0.0",
+      "version": "1.0.4",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1h70axdq5b7shqm15wamjsx9c4m857il3i3hlpnj4aabh2ijykvd",
+      "sha256": "1l273iq0shx6lpnznfjr9j0csmw09qf365dmiwhzija1dck2r7vw",
       "depends": ["BiocFileCache", "SummarizedExperiment", "cli", "data_table", "jsonlite"]
     },
     "RnBeads": {
@@ -6956,9 +6970,9 @@
     },
     "S4Arrays": {
       "name": "S4Arrays",
-      "version": "1.14.0",
+      "version": "1.14.3",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1iwya92ipn27hfg6my5s91k8m2k3l4acxxqymvdpqab3dxb9x16y",
+      "sha256": "1arfiac7mzq9q9aj9cpgxxrdxgc7mmidrw5dhpabnsvkhyam8gqw",
       "depends": ["BiocGenerics", "IRanges", "Matrix", "S4Vectors", "abind"]
     },
     "S4Cartographer": {
@@ -7166,9 +7180,9 @@
     },
     "SMAD": {
       "name": "SMAD",
-      "version": "1.30.0",
+      "version": "1.30.1",
       "spdx": ["MIT"],
-      "sha256": "1805242q221a6cfigvn7lfwlzd33mylqgb20b4wh9x3wr76vi7n4",
+      "sha256": "0f0r128kmxirgmsga7k1v2w2qr0hcgdbb2a571gq1jyd4gjhl2z6",
       "depends": ["Rcpp", "RcppAlgos", "data_table", "dplyr", "magrittr", "tidyr"]
     },
     "SMITE": {
@@ -7180,9 +7194,9 @@
     },
     "SMTrackR": {
       "name": "SMTrackR",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "spdx": ["MIT"],
-      "sha256": "13ss0zfbmz6gnspwr6ah44ff9089218ijpsfy840l13iyv7zgc39",
+      "sha256": "02h3yfbjrzcvzvavz5zcpby0f3r55idr27swc09kpzi2gsayq8k1",
       "depends": ["BiocFileCache", "GenomicRanges", "S4Vectors", "jsonlite", "rtracklayer", "stringr"]
     },
     "SNAGEE": {
@@ -7257,9 +7271,9 @@
     },
     "SPOTlight": {
       "name": "SPOTlight",
-      "version": "1.18.0",
+      "version": "1.18.2",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "1ic86v8r8qbngw4jan0p280n8rrrqijkzf38gsr2s56jcqjdqdjc",
+      "sha256": "05sgay2pym45dryqsjsllmxw1si3jvh96mwdnaic7ww730dda817",
       "depends": ["Matrix", "Rcpp", "RcppEigen", "SingleCellExperiment", "ggplot2", "sparseMatrixStats"]
     },
     "SPsimSeq": {
@@ -7432,9 +7446,9 @@
     },
     "ShortRead": {
       "name": "ShortRead",
-      "version": "1.72.0",
+      "version": "1.72.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "058v0zc225smxx0wppdpbiqcl1w3vdbva1f15dw81vvy9hs291rp",
+      "sha256": "1clv530h7gx00byzrhsbkf9h5hv49j71gldqvl21cjkahrf4xdfp",
       "depends": ["Biobase", "BiocGenerics", "BiocParallel", "Biostrings", "GenomicAlignments", "GenomicRanges", "IRanges", "Rhtslib", "Rsamtools", "S4Vectors", "Seqinfo", "XVector", "hwriter", "lattice", "latticeExtra", "pwalign"]
     },
     "SiPSiC": {
@@ -7558,9 +7572,9 @@
     },
     "SparseArray": {
       "name": "SparseArray",
-      "version": "1.13.5",
+      "version": "1.14.0",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0dh81xf9vp3y3rwka2rjrdxx281lvfsvmmaz65h0z5wxpnkxx9y0",
+      "sha256": "1yh3d8sdcm8h2xr0c2la6agprz5yikjxp486b9mkwzb4h62hd8qn",
       "depends": ["BiocGenerics", "IRanges", "Matrix", "MatrixGenerics", "S4Arrays", "S4Vectors", "XVector", "matrixStats"]
     },
     "SparseSignatures": {
@@ -7642,9 +7656,9 @@
     },
     "Spectra": {
       "name": "Spectra",
-      "version": "1.24.0",
+      "version": "1.24.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0xc2gvxzwwrsx89kl52jxa4x02nx1zgxcp1lk8b2nixk8fsybcqi",
+      "sha256": "03rbahvlf1cf6xppl9vplh95mqri1w5sgmci0j95y00ixnx3a9n1",
       "depends": ["BiocGenerics", "BiocParallel", "IRanges", "MASS", "MetaboCoreUtils", "MsCoreUtils", "ProtGenerics", "S4Vectors", "data_table", "fs"]
     },
     "SpectraQL": {
@@ -7656,9 +7670,9 @@
     },
     "SpectraStash": {
       "name": "SpectraStash",
-      "version": "0.99.7",
+      "version": "1.0.0",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0cciwiy2yz6jdcm48f2y144pi26ybyybbvp61xkzh3szqvixxwqc",
+      "sha256": "12nhpv1jwpp7g3haama8cf5cwn5pavvd3ykzi4jsych719sv7794",
       "depends": ["BiocParallel", "MsStash", "S4Vectors", "Spectra", "alabaster_base", "jsonlite"]
     },
     "SpectralTAD": {
@@ -7670,9 +7684,9 @@
     },
     "SpectriPy": {
       "name": "SpectriPy",
-      "version": "1.3.0",
+      "version": "1.4.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0b6j8yd0hmky4cbpjs2lnf0lbcpb940iyvfz644mnviwpglvqxfx",
+      "sha256": "0pa94wnjin18bwvx0ql94iharwnl32wzjjycvy63crz0im7xcdrk",
       "depends": ["IRanges", "MsCoreUtils", "ProtGenerics", "S4Vectors", "Spectra", "data_table", "reticulate", "snakecase"]
     },
     "SpiecEasi": {
@@ -7775,10 +7789,10 @@
     },
     "SummarizedExperiment": {
       "name": "SummarizedExperiment",
-      "version": "1.44.0",
+      "version": "1.44.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1bfbplnqbdkybhg9fw1xd6m0a7gc2l11x2xnnnqwn0v3a7cpvccv",
-      "depends": ["Biobase", "BiocGenerics", "DelayedArray", "GenomicRanges", "IRanges", "Matrix", "MatrixGenerics", "S4Arrays", "S4Vectors", "Seqinfo"]
+      "sha256": "124ndmv726nn4g7aqfdlkriwgnvi7fmvp27smz7war2qwkb1qjz2",
+      "depends": ["Biobase", "BiocGenerics", "DelayedArray", "GenomicRanges", "IRanges", "MatrixGenerics", "S4Arrays", "S4Vectors", "Seqinfo"]
     },
     "SummarizedHeatmap": {
       "name": "SummarizedHeatmap",
@@ -7824,9 +7838,9 @@
     },
     "SynExtend": {
       "name": "SynExtend",
-      "version": "1.26.0",
+      "version": "1.26.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0zkcvdwqmw4ah6crfvwlvi1sd1qgxsdykc5s4w0f1qrdymvihw20",
+      "sha256": "1qcxy92xzjpz208ix45483259hkpbhmz130w3kavidjyb8r7vqmj",
       "depends": ["Biostrings", "DBI", "DECIPHER", "IRanges", "RSQLite", "S4Vectors"]
     },
     "SynMut": {
@@ -8013,10 +8027,10 @@
     },
     "TREG": {
       "name": "TREG",
-      "version": "1.18.0",
+      "version": "1.18.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0kpn88dmss5bm1v0knhhbhxb4rswmjjslw6cc9khv0xamriznc18",
-      "depends": ["Matrix", "SummarizedExperiment", "purrr", "rafalib"]
+      "sha256": "0my89v7w3zmvkybifczpnxkf0fz240ymi79cf5qwvklx5n7i8yj2",
+      "depends": ["Matrix", "SummarizedExperiment", "cli", "purrr", "rafalib", "rlang"]
     },
     "TRESS": {
       "name": "TRESS",
@@ -8195,9 +8209,9 @@
     },
     "UCSC_utils": {
       "name": "UCSC.utils",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1v5srwmcgr2ln4x6k0virbl0wsdl69kna1l24jgv6ag3lqilpdfb",
+      "sha256": "10fz2bd8fdq88ml35ihijgqvx7wkpdkbbhy68q6g4zklkk43pfng",
       "depends": ["S4Vectors", "httr", "jsonlite"]
     },
     "UCell": {
@@ -8307,9 +8321,9 @@
     },
     "VariantAnnotation": {
       "name": "VariantAnnotation",
-      "version": "1.59.4",
+      "version": "1.60.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1ncfa0amiic789gq7bhkr78adqf6xrfw5k64mddrbyqp4wg4fqjy",
+      "sha256": "19nqmrrkgrbyryyrs2zh6h3n9r9hj8rdz3q858c3ckildhpcpkkg",
       "depends": ["AnnotationDbi", "BSgenome", "Biobase", "BiocGenerics", "Biostrings", "DBI", "GenomicFeatures", "GenomicRanges", "IRanges", "MatrixGenerics", "Rhtslib", "Rsamtools", "S4Vectors", "Seqinfo", "SummarizedExperiment", "XVector", "curl", "rtracklayer"]
     },
     "VariantExperiment": {
@@ -8734,9 +8748,9 @@
     },
     "amplican": {
       "name": "amplican",
-      "version": "1.35.6",
+      "version": "1.36.2",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "09jzj73n4ggz4lwy33cg5ibfwxm420p8qnpw0skbs03fbc37cfz7",
+      "sha256": "0dc4ihrx51xvsjqx3m88ws7yxhfjq9v6xgqiipvfpi0bcwy25z0b",
       "depends": ["BiocGenerics", "BiocParallel", "Biostrings", "GenomicRanges", "IRanges", "Matrix", "Rcpp", "S4Vectors", "Seqinfo", "ShortRead", "cluster", "data_table", "ggplot2", "ggthemes", "gridExtra", "gtable", "knitr", "matrixStats", "pwalign", "rlang", "rmarkdown", "stringr"]
     },
     "anansi": {
@@ -9007,9 +9021,9 @@
     },
     "bambu": {
       "name": "bambu",
-      "version": "3.16.0",
+      "version": "3.16.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0h3m79jp90li1j3fg3mny9n8l9wsmmzdhh2iwk040zgnhhc4da12",
+      "sha256": "1zsqwiz46dbg6vibwla89kqf475lifynicxyk0kdsjgb361skvkz",
       "depends": ["BSgenome", "BiocGenerics", "BiocParallel", "GenomeInfoDb", "GenomicAlignments", "GenomicFeatures", "GenomicRanges", "IRanges", "Rcpp", "RcppArmadillo", "Rsamtools", "S4Vectors", "SummarizedExperiment", "data_table", "dplyr", "tidyr", "xgboost"]
     },
     "bamsignals": {
@@ -9224,10 +9238,10 @@
     },
     "biocthis": {
       "name": "biocthis",
-      "version": "1.24.0",
+      "version": "1.24.25",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1xdw703k6ysy0f6vwmv9hcncbpf9jmznlxnzni225nz56nvds7w5",
-      "depends": ["BiocManager", "fs", "glue", "rlang", "styler", "usethis"]
+      "sha256": "0gpsygb9gzrji11nn4bl8m7g52zhm7x4vqxks5rhlgkz5lj0ykws",
+      "depends": ["BiocManager", "cli", "desc", "fs", "glue", "rlang", "styler", "usethis"]
     },
     "biodb": {
       "name": "biodb",
@@ -9238,9 +9252,9 @@
     },
     "biomaRt": {
       "name": "biomaRt",
-      "version": "2.70.2",
+      "version": "2.70.7",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0raygl34b1qqxrz8w3kl08w8sb6948nfd70dy0jqgsb9gq9x383d",
+      "sha256": "0pyiipbv1250zlrampi9s6g00n7j1w12wcf13d8mg6ha3i8p1lrl",
       "depends": ["AnnotationDbi", "BiocFileCache", "curl", "httr2", "progress", "stringr", "xml2"]
     },
     "biomformat": {
@@ -9308,9 +9322,9 @@
     },
     "bluster": {
       "name": "bluster",
-      "version": "1.24.0",
+      "version": "1.24.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "11nhhpkdyk043xyrywf1z49lw2kbaqa3p16ssigv2rzki7rxsm83",
+      "sha256": "1yhifj7c17p4zi06cja826hb25634spy68fxsvnxyrlgf9hd8s15",
       "depends": ["BiocNeighbors", "BiocParallel", "Matrix", "Rcpp", "S4Vectors", "assorthead", "cluster", "igraph"]
     },
     "bnbc": {
@@ -9371,9 +9385,9 @@
     },
     "bugsigdbr": {
       "name": "bugsigdbr",
-      "version": "1.20.0",
+      "version": "1.20.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0lh22qh01pwlc7dgv80v3f4fdkbscv3g0ygq7pan1gl0f53rzmwv",
+      "sha256": "0s44ib93qlnwj4mc1fim0jv4995gzmharsyafxwzpscg2kahi5yg",
       "depends": ["BiocFileCache", "vroom"]
     },
     "bumphunter": {
@@ -9511,9 +9525,9 @@
     },
     "cellNexus": {
       "name": "cellNexus",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["GPL-2.0-only"],
-      "sha256": "0w7z45bxwva6djd5vdy4n6pf7dyr9hgkiax6vrj3n69jvlfy2r73",
+      "sha256": "0d3dk5sycmlva5zl67kkbg5hb5laq6cpnamarm3rbj3i6rm7d4cq",
       "depends": ["BiocGenerics", "DBI", "HDF5Array", "Matrix", "S4Vectors", "SingleCellExperiment", "SummarizedExperiment", "anndataR", "checkmate", "cli", "curl", "dbplyr", "dplyr", "duckdb", "glue", "httr", "lifecycle", "purrr", "rclipboard", "rlang", "shiny", "shinyWidgets", "stringr", "tibble", "zellkonverter"]
     },
     "cellbaseR": {
@@ -9623,10 +9637,10 @@
     },
     "chihaya": {
       "name": "chihaya",
-      "version": "1.14.0",
+      "version": "1.14.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "1zz9wi48vww9aqzn4fav4ghvx4nk5pa06j1xla8ykfqg68qhm7d1",
-      "depends": ["DelayedArray", "HDF5Array", "Matrix", "Rcpp", "Rhdf5lib", "rhdf5"]
+      "sha256": "1rvxknrl67pnwji2w991gcr39i5asviypa9siyrim8m4kh9axlyv",
+      "depends": ["DelayedArray", "HDF5Array", "Matrix", "Rcpp", "Rhdf5lib", "S4Arrays", "rhdf5"]
     },
     "chimeraviz": {
       "name": "chimeraviz",
@@ -10372,9 +10386,9 @@
     },
     "decontX": {
       "name": "decontX",
-      "version": "1.12.0",
+      "version": "1.12.1",
       "spdx": ["MIT"],
-      "sha256": "1l5phh79bgnrm00h6d00bc435vas5fv41b9xc7qrqyjsvnzc6lsx",
+      "sha256": "1s8070a1ymw5mk1yqmd9kbynfw9qm6djaxy6fqqyps0l25z7f95w",
       "depends": ["BH", "DelayedArray", "MCMCprecision", "Matrix", "Rcpp", "RcppEigen", "RcppParallel", "S4Vectors", "SeuratObject", "SingleCellExperiment", "StanHeaders", "SummarizedExperiment", "dbscan", "ggplot2", "patchwork", "rstan", "rstantools", "scrapper", "withr"]
     },
     "decontam": {
@@ -10435,24 +10449,24 @@
     },
     "derfinder": {
       "name": "derfinder",
-      "version": "1.48.0",
+      "version": "1.48.4",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0f15nfyk30x8snry6y9qyxvkh07k7kkj6jxwx45kbg9pr5v7rzm3",
-      "depends": ["AnnotationDbi", "BiocGenerics", "BiocParallel", "GenomeInfoDb", "GenomicAlignments", "GenomicFeatures", "GenomicFiles", "GenomicRanges", "Hmisc", "IRanges", "Rsamtools", "S4Vectors", "Seqinfo", "bumphunter", "derfinderHelper", "qvalue", "rtracklayer"]
+      "sha256": "1bsrzk4s477qxxvp1fj27fms7s30lphf95p2jrjv84vn9ihsrvfr",
+      "depends": ["AnnotationDbi", "BiocGenerics", "BiocParallel", "GenomeInfoDb", "GenomicAlignments", "GenomicFeatures", "GenomicFiles", "GenomicRanges", "Hmisc", "IRanges", "Rsamtools", "S4Vectors", "Seqinfo", "bumphunter", "cli", "derfinderHelper", "qvalue", "rlang", "rtracklayer"]
     },
     "derfinderHelper": {
       "name": "derfinderHelper",
-      "version": "1.48.0",
+      "version": "1.48.3",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1hz4ij94n5gynbsjrzc9dyy7cyyh0dskgvhbdi2pjl68fhxb2djw",
-      "depends": ["IRanges", "Matrix", "S4Vectors"]
+      "sha256": "1gi8r3pvy81l9zbm3nz246dashh8sngmy7d0i2j1pdm9xv20la6p",
+      "depends": ["IRanges", "Matrix", "S4Vectors", "cli", "rlang"]
     },
     "derfinderPlot": {
       "name": "derfinderPlot",
-      "version": "1.47.0",
+      "version": "1.48.4",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1misb5fxa70gs57pkgkdnz9vgrvcxfxphxsms7369fry5mcj4i4y",
-      "depends": ["GenomeInfoDb", "GenomicFeatures", "GenomicRanges", "IRanges", "RColorBrewer", "S4Vectors", "Seqinfo", "derfinder", "ggbio", "ggplot2", "limma", "plyr", "reshape2", "scales"]
+      "sha256": "110i382391hw7g47r4ab782bq2sfxm8qlr506brsr3ll4q7rm42p",
+      "depends": ["GenomeInfoDb", "GenomicFeatures", "GenomicRanges", "IRanges", "RColorBrewer", "S4Vectors", "Seqinfo", "cli", "derfinder", "ggbio", "ggplot2", "limma", "plyr", "reshape2", "rlang", "scales"]
     },
     "destiny": {
       "name": "destiny",
@@ -10694,9 +10708,9 @@
     },
     "edgeR": {
       "name": "edgeR",
-      "version": "5.0.0",
+      "version": "5.0.1",
       "spdx": ["GPL-2.0-only", "GPL-3.0-only"],
-      "sha256": "14ma62mkmv4c7z4cw4hzm1kw0ff1isbvwcsm9clkb9ffmiahiqzz",
+      "sha256": "04py8dqqbbx4dm2ia8aicarccljvk3yf1ns3qn6id8kpiav2p7gy",
       "depends": ["limma"]
     },
     "eds": {
@@ -10743,10 +10757,10 @@
     },
     "enrichplot": {
       "name": "enrichplot",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "105zxg9hhwcs1kh5msg8pl22cwf5n4rna3wcakf3w1m50sar7gaj",
-      "depends": ["DOSE", "GOSemSim", "RColorBrewer", "aplot", "dplyr", "enrichit", "ggfun", "ggnewscale", "ggplot2", "ggrepel", "ggtangle", "ggtree", "igraph", "purrr", "reshape2", "rlang", "scatterpie", "tidydr", "yulab_utils"]
+      "sha256": "1dwapy500ld82x4d4c600hf9lmmqmfi8f52c67bqa52wqrsn1i21",
+      "depends": ["AnnotationDbi", "DOSE", "GOSemSim", "GO_db", "RColorBrewer", "aplot", "dplyr", "enrichit", "ggfun", "ggnewscale", "ggplot2", "ggrepel", "ggtangle", "ggtree", "igraph", "purrr", "reshape2", "rlang", "scatterpie", "tidydr", "yulab_utils"]
     },
     "ensembldb": {
       "name": "ensembldb",
@@ -10778,9 +10792,9 @@
     },
     "epialleleR": {
       "name": "epialleleR",
-      "version": "1.22.0",
+      "version": "1.22.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0vgc37xv8brypxji6l10qlv6f18dc346d4v7vvxc8rwfjz7aw82w",
+      "sha256": "07mg9l6bb6xkcjwpcls1hi4lv4scvj5jl3mg7mciv0xh4zb5xbmq",
       "depends": ["BH", "BiocGenerics", "GenomicRanges", "Rcpp", "Rhtslib", "data_table"]
     },
     "epidecodeR": {
@@ -11618,9 +11632,9 @@
     },
     "gesel": {
       "name": "gesel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["MIT"],
-      "sha256": "032ddg0425mv15552kjyxzg6b3viddvmgdjv2hf2fs0flpzijhr5",
+      "sha256": "1zpk93il1vjzr71bjwwxgc7d4cnksmhh6jp2733wnsv1fzgz8mv1",
       "depends": ["Rcpp", "assorthead", "httr2", "rappdirs"]
     },
     "getDEE2": {
@@ -11926,9 +11940,9 @@
     },
     "h5mread": {
       "name": "h5mread",
-      "version": "1.5.7",
+      "version": "1.6.0",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1jqr44xkb2flpl4jyq5d2926kgapjcyfvl30axl2lbfxllrpxs27",
+      "sha256": "10dcnvva6nfjqk7xy4szrzcgj9j15qmwnvv06lm8j8j8mny526qq",
       "depends": ["BiocGenerics", "IRanges", "Rhdf5lib", "S4Arrays", "S4Vectors", "SparseArray", "rhdf5", "rhdf5filters"]
     },
     "h5vc": {
@@ -12269,23 +12283,23 @@
     },
     "igblastr": {
       "name": "igblastr",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0kkjgbf838q7vr5gblf0dppx5g1fh45069cr4a1g3fsw6ngvinmx",
+      "sha256": "0b75snswxk2v12rxzgrgzb364d9b043h7ik52bl9k098s7f0gdk1",
       "depends": ["BiocGenerics", "Biostrings", "GenomeInfoDb", "IRanges", "R_utils", "S4Vectors", "curl", "httr", "jsonlite", "rvest", "tibble", "xml2", "xtable"]
     },
     "igvR": {
       "name": "igvR",
-      "version": "1.34.0",
+      "version": "1.34.1",
       "spdx": ["MIT"],
-      "sha256": "1qblxrgp7palp85qxf330xybxdavmq29fg2mj7j2mll6gj6p954v",
+      "sha256": "0qmz7b414s2h1wh32vqfazrknbclpa3myxf1bn7k2k7r7h1jdq4g",
       "depends": ["BiocGenerics", "BrowserViz", "GenomicAlignments", "GenomicRanges", "RColorBrewer", "VariantAnnotation", "httpuv", "httr", "rtracklayer"]
     },
     "igvShiny": {
       "name": "igvShiny",
-      "version": "1.10.0",
+      "version": "1.10.2",
       "spdx": ["MIT"],
-      "sha256": "1mx63rglirjny0ldawzxd02744qwyvj95q33s18vqld8lmfgs6bm",
+      "sha256": "11xy8czv06mjs1y91badlv179zhmjrr6bhmb5gj0d45w9z717npp",
       "depends": ["BiocGenerics", "GenomeInfoDb", "GenomeInfoDbData", "GenomicRanges", "checkmate", "futile_logger", "htmlwidgets", "httr", "jsonlite", "randomcoloR", "shiny"]
     },
     "illuminaio": {
@@ -12381,9 +12395,9 @@
     },
     "inferRecom": {
       "name": "inferRecom",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0i3z0kib7yl44zck98lflkzxsw0wyy5zak5i0h48x4q6narj16ga",
+      "sha256": "0zyv1j9v7rh43xxy7z5ll7w511wksbyn3ivhasp5m1i6iq2hfibk",
       "depends": ["BiocParallel", "Biostrings", "GenomicRanges", "IRanges", "S4Vectors", "VariantAnnotation", "dplyr", "snpStats"]
     },
     "infercnv": {
@@ -12577,9 +12591,9 @@
     },
     "lefser": {
       "name": "lefser",
-      "version": "1.24.0",
+      "version": "1.24.5",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1va0vr2pyfia5iqwb9izkbhp4049hxq9ndk4csln44pgj58y56sn",
+      "sha256": "02q8bgwx7r2qz1qj8syzkc9b0ygq0bpqp5zw14pfsvf8jp2kklnw",
       "depends": ["BiocGenerics", "MASS", "S4Vectors", "SummarizedExperiment", "ape", "coin", "dplyr", "forcats", "ggplot2", "ggrepel", "ggtree", "mia", "purrr", "stringr", "testthat", "tibble", "tidyr", "tidyselect", "treeio"]
     },
     "lemur": {
@@ -12612,9 +12626,9 @@
     },
     "limma": {
       "name": "limma",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "spdx": ["GPL-2.0-only", "GPL-3.0-only"],
-      "sha256": "1d3sg9xcsrckmrhyiic0kn8fz99hsjsrkfl5sl03fcczp78k6a41",
+      "sha256": "1i26dfkfmcvw204kbisy6jjz42flqy85s6z00bi8gxh9vlkpcf92",
       "depends": ["statmod"]
     },
     "limmaGUI": {
@@ -12920,10 +12934,10 @@
     },
     "megadepth": {
       "name": "megadepth",
-      "version": "1.23.0",
+      "version": "1.24.10",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1k5ngjdczl0jszn1rcy9g946kyh28p261wwg3ygz6p61bsc2dlb1",
-      "depends": ["GenomicRanges", "cmdfun", "dplyr", "fs", "magrittr", "readr", "xfun"]
+      "sha256": "098822kd9ivchzgs9cr30gdjnfrg3a9rhwhk8lgiqdkzld6zhly3",
+      "depends": ["GenomicRanges", "cli", "cmdfun", "dplyr", "fs", "magrittr", "readr", "rlang", "xfun"]
     },
     "memes": {
       "name": "memes",
@@ -14026,9 +14040,9 @@
     },
     "openPrimeR": {
       "name": "openPrimeR",
-      "version": "1.36.0",
+      "version": "1.36.1",
       "spdx": ["GPL-2.0-only"],
-      "sha256": "10dbjyz1qgvqf9kw5fxxh7bi7bcm78g1qzsrq4z38cpzsa8bq5q3",
+      "sha256": "1sk5x44i3dgqkb5kiy0kriwhpwdiviaqvdqhlf9x977g0zv7qhd5",
       "depends": ["BiocGenerics", "Biostrings", "DECIPHER", "GenomicRanges", "Hmisc", "IRanges", "RColorBrewer", "S4Vectors", "XML", "ape", "digest", "dplyr", "foreach", "ggplot2", "lpSolveAPI", "magrittr", "openxlsx", "plyr", "pwalign", "reshape2", "scales", "seqinr", "stringdist", "stringr", "uniqtag"]
     },
     "oposSOM": {
@@ -14061,9 +14075,9 @@
     },
     "orthogene": {
       "name": "orthogene",
-      "version": "1.20.0",
+      "version": "1.20.1",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "05w0wyg1rqipmfbsr9k360ypvdy3n55pr6m9dpp2rvlc45d4ibf3",
+      "sha256": "1qq5zbh7f5ib1vi8832vxymh7hkgd72qiv9cfr3id8ygw10aisn1",
       "depends": ["DelayedArray", "Matrix", "babelgene", "data_table", "dplyr", "ggplot2", "ggpubr", "ggtree", "gprofiler2", "homologene", "jsonlite", "magrittr", "patchwork", "repmis"]
     },
     "orthos": {
@@ -14415,6 +14429,13 @@
       "spdx": ["GPL-3.0-only"],
       "sha256": "1x3yqh3nwxgs598gqs0c6riphpmskdcz29p9f5mb0vn5ngx2l8wi",
       "depends": ["BSgenome", "Biostrings", "Seqinfo", "digest", "magrittr", "rmarkdown", "visNetwork"]
+    },
+    "plaid": {
+      "name": "plaid",
+      "version": "1.2.0",
+      "spdx": ["GPL-3.0-only"],
+      "sha256": "17p4bfzz01k3q55iqi2k6pw0s6znhg3y31059kf9asi3r6nd0w5a",
+      "depends": ["BiocSet", "GSVA", "Matrix", "MatrixGenerics", "SummarizedExperiment", "collapse", "fgsea", "matrixStats", "qlcMatrix"]
     },
     "planet": {
       "name": "planet",
@@ -14775,10 +14796,10 @@
     },
     "qsvaR": {
       "name": "qsvaR",
-      "version": "1.18.0",
+      "version": "1.18.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "154w9xv82ddqjr8z72l6hyzxim40vjgc4q10k390nkfqicv1snby",
-      "depends": ["SummarizedExperiment", "dplyr", "ggplot2", "rlang", "sva"]
+      "sha256": "1cp106gfdg6cspmx7rz3b0xv8jgj7k47vdmpkj1w20cyxzwv924l",
+      "depends": ["SummarizedExperiment", "cli", "dplyr", "ggplot2", "rlang", "sva"]
     },
     "quantMSImageR": {
       "name": "quantMSImageR",
@@ -14985,17 +15006,17 @@
     },
     "recount": {
       "name": "recount",
-      "version": "1.40.0",
+      "version": "1.40.4",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0mr2dg5j12ajfn5py9v9k0vyg9g4s1pqf6x2qlxvl7bgf6mbdscw",
-      "depends": ["BiocParallel", "GEOquery", "GenomeInfoDb", "GenomicRanges", "IRanges", "RCurl", "S4Vectors", "SummarizedExperiment", "derfinder", "downloader", "rentrez", "rtracklayer"]
+      "sha256": "03a9j0nd43jh4kl8zxcdxky1dazy419y8h2n7nf6lndlzs5paq8f",
+      "depends": ["BiocParallel", "GEOquery", "GenomeInfoDb", "GenomicRanges", "IRanges", "RCurl", "S4Vectors", "SummarizedExperiment", "cli", "derfinder", "downloader", "rentrez", "rlang", "rtracklayer"]
     },
     "recount3": {
       "name": "recount3",
-      "version": "1.23.0",
+      "version": "1.24.21",
       "spdx": ["Artistic-2.0"],
-      "sha256": "17hjdkpvpr1p70fvqw0xxnvz426r1277lqw4j2g0mr3cl0s2d9xx",
-      "depends": ["BiocFileCache", "GenomicRanges", "Matrix", "R_utils", "S4Vectors", "SummarizedExperiment", "data_table", "httr", "rtracklayer", "sessioninfo"]
+      "sha256": "12j04a1szmxm2vd85kq0vq5pim9d5vdngs4lny9r3ddwb3l7w6a3",
+      "depends": ["BiocFileCache", "GenomicRanges", "Matrix", "R_utils", "S4Vectors", "Seqinfo", "SummarizedExperiment", "cli", "data_table", "httr", "jsonlite", "rlang", "rtracklayer", "sessioninfo"]
     },
     "recountmethylation": {
       "name": "recountmethylation",
@@ -15013,10 +15034,10 @@
     },
     "regionReport": {
       "name": "regionReport",
-      "version": "1.47.0",
+      "version": "1.48.2",
       "spdx": ["Artistic-2.0"],
-      "sha256": "19ryvh55jfmdbfmln95277yp9hx8f94rnfw3a97fq1i90la8wyy2",
-      "depends": ["BiocStyle", "DEFormats", "DESeq2", "GenomeInfoDb", "GenomicRanges", "RefManageR", "S4Vectors", "Seqinfo", "SummarizedExperiment", "derfinder", "knitr", "knitrBootstrap", "rmarkdown"]
+      "sha256": "163z44zvjiq398wkxv43cp5akygil73wknrhq82q87qq33kjlk6g",
+      "depends": ["BiocStyle", "DEFormats", "DESeq2", "GenomeInfoDb", "GenomicRanges", "RefManageR", "S4Vectors", "Seqinfo", "SummarizedExperiment", "cli", "derfinder", "knitr", "knitrBootstrap", "rlang", "rmarkdown"]
     },
     "regionalpcs": {
       "name": "regionalpcs",
@@ -15104,9 +15125,9 @@
     },
     "rhdf5": {
       "name": "rhdf5",
-      "version": "2.58.0",
+      "version": "2.58.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "09g7dm9md0v16pjxh24m1xaji25s52vpk8bmibijiclgprbyslfm",
+      "sha256": "1w05rggaj8dk3bzl9wcikdgrzvallaphacp7p5bkdjq9lpqj9cnl",
       "depends": ["Rhdf5lib", "rhdf5filters"]
     },
     "rhdf5client": {
@@ -15279,9 +15300,9 @@
     },
     "rtracklayer": {
       "name": "rtracklayer",
-      "version": "1.73.0",
+      "version": "1.74.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0ihfk8wjxld8zl0l9nhqjgaqxz00iva29gpafh0shwhp0w3sddc6",
+      "sha256": "0j9m3pd2i0kma0pwl5wbj6079bqa6kqhscyvq1lk71q1c0a2q30w",
       "depends": ["BiocGenerics", "BiocIO", "Biostrings", "GenomicAlignments", "GenomicRanges", "IRanges", "Rsamtools", "S4Vectors", "Seqinfo", "XML", "XVector", "curl", "httr", "restfulr"]
     },
     "sRACIPE": {
@@ -16133,9 +16154,9 @@
     },
     "singleCellTK": {
       "name": "singleCellTK",
-      "version": "2.24.0",
+      "version": "2.24.1",
       "spdx": ["MIT"],
-      "sha256": "1xz0in7iikwy94bpa2yzfjnarbjfmw6kqjrzzvy6xagrilyy0r61",
+      "sha256": "1mpzyik0sm65iaks133pqsyrfn0azi35z3xkcsxzg74rj28p4jys",
       "depends": ["AnnotationHub", "Biobase", "BiocParallel", "BiocSingular", "ComplexHeatmap", "DESeq2", "DT", "DelayedArray", "DelayedMatrixStats", "DropletUtils", "ExperimentHub", "GSEABase", "GSVA", "GSVAdata", "KernSmooth", "MAST", "Matrix", "ROCR", "R_utils", "Rtsne", "S4Vectors", "Seurat", "SingleCellExperiment", "SingleR", "SoupX", "SummarizedExperiment", "TENxPBMCData", "TSCAN", "TrajectoryUtils", "VAM", "anndata", "ape", "batchelor", "bluster", "celda", "celldex", "circlize", "cluster", "colorspace", "colourpicker", "cowplot", "data_table", "decontX", "dplyr", "eds", "enrichR", "ensembldb", "fields", "ggplot2", "ggplotify", "ggrepel", "ggtree", "gridExtra", "igraph", "lifecycle", "limma", "magrittr", "matrixStats", "metap", "msigdbr", "multtest", "plotly", "plyr", "reshape2", "reticulate", "rlang", "rmarkdown", "scDblFinder", "scRNAseq", "scater", "scds", "scran", "scrapper", "shiny", "shinyalert", "shinycssloaders", "shinyjs", "stringr", "sva", "tibble", "tidyr", "tximport", "withr", "yaml", "zellkonverter", "zinbwave"]
     },
     "singscore": {
@@ -16210,9 +16231,9 @@
     },
     "smoppix": {
       "name": "smoppix",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "spdx": ["GPL-2.0-only"],
-      "sha256": "0p39jffy3xrjki4lv15nw94664qzknzymp33lw8440c2097xdsm5",
+      "sha256": "11ivf7m011aa0i5nawip5k0cbafb0p6w3097b4klxv873gcymr52",
       "depends": ["BiocParallel", "Rcpp", "Rdpack", "Rfast", "SpatialExperiment", "SummarizedExperiment", "ggplot2", "lme4", "lmerTest", "mgcv", "openxlsx", "reformulas", "spatstat_geom", "spatstat_model", "spatstat_random"]
     },
     "snapcount": {
@@ -16277,6 +16298,13 @@
       "spdx": ["MIT"],
       "sha256": "0pmznm83l2xmzswn9zfbj2vvhh7bddldfac8izfwjsbxsbm7ilxr",
       "depends": ["BiocFileCache", "DT", "IRanges", "SingleCellExperiment", "SpatialExperiment", "SummarizedExperiment", "cowplot", "dplyr", "ggnewscale", "ggplot2", "ggpubr", "ggraph", "ggrepel", "impute", "leapR", "limma", "magrittr", "matrixStats", "plotly", "png", "readxl", "reticulate", "scales", "sf", "spdep", "terra", "tibble", "tidygraph", "tidyr", "tidyverse"]
+    },
+    "sparrow": {
+      "name": "sparrow",
+      "version": "1.20.0",
+      "spdx": ["MIT"],
+      "sha256": "0ap2xlijh3af2h5c3nwpkddzxd3x2229frp7gdfa92sn9977lxr1",
+      "depends": ["BiocGenerics", "BiocParallel", "BiocSet", "ComplexHeatmap", "DelayedMatrixStats", "GSEABase", "Matrix", "babelgene", "checkmate", "circlize", "data_table", "edgeR", "ggplot2", "irlba", "limma", "plotly", "viridis"]
     },
     "sparseMatrixStats": {
       "name": "sparseMatrixStats",
@@ -16343,9 +16371,9 @@
     },
     "spicyR": {
       "name": "spicyR",
-      "version": "2.0.2",
+      "version": "2.0.7",
       "spdx": ["GPL-2.0-only", "GPL-3.0-only"],
-      "sha256": "0bwi8gr6lvq3v8l3wyq6kn5sbc3r3nsj66pz3fy7i2y64cq0p1l2",
+      "sha256": "1bzf0fmlnsx9pw3f5bh0m31rjcfg91x8nbx43amd22hcy2779x4d",
       "depends": ["BiocParallel", "Rcpp", "RcppEigen", "RhpcBLASctl", "S4Vectors", "ggplot2", "survival"]
     },
     "spikeLI": {
@@ -16574,9 +16602,9 @@
     },
     "sva": {
       "name": "sva",
-      "version": "3.59.0",
+      "version": "3.62.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "1mmsaw3d3vv47v3j12r5dh9l7svnwpscmvd2pz3i1mhyirv2a0qi",
+      "sha256": "0pcs6k2rc2642wq74lkczjpwzpv75qanmznz0vfnh60c3c1h3bmk",
       "depends": ["BiocParallel", "edgeR", "genefilter", "limma", "matrixStats", "mgcv"]
     },
     "svaNUMT": {
@@ -17078,9 +17106,9 @@
     },
     "tximeta": {
       "name": "tximeta",
-      "version": "1.32.0",
+      "version": "1.32.1",
       "spdx": ["GPL-2.0-only"],
-      "sha256": "0ydp7rmxiw8scp6ms066czd1lc0qvwf5hb21bj0d6lw1b1vfvwyk",
+      "sha256": "10v245y66acld5ksa21qr8vdy9bxbcwbld21mdg665rmvgh2f3bg",
       "depends": ["AnnotationDbi", "AnnotationHub", "BiocFileCache", "Biostrings", "DBI", "GenomicFeatures", "GenomicRanges", "IRanges", "Matrix", "S4Vectors", "Seqinfo", "SummarizedExperiment", "ensembldb", "jsonlite", "tibble", "txdbmaker", "tximport"]
     },
     "tximport": {
@@ -17169,10 +17197,10 @@
     },
     "visiumStitched": {
       "name": "visiumStitched",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "spdx": ["Artistic-2.0"],
-      "sha256": "0wzgnsiadynkq9pzbm500r657k8nb2p2mkwghs58lrk4k1lj82m4",
-      "depends": ["BiocBaseUtils", "BiocGenerics", "DropletUtils", "Matrix", "S4Vectors", "SingleCellExperiment", "SpatialExperiment", "SummarizedExperiment", "clue", "dplyr", "imager", "pkgcond", "readr", "rjson", "spatialLIBD", "stringr", "tibble", "tidyr", "xml2"]
+      "sha256": "01pcvpgjp3a0mzdmbz88bmkmg18pl3ck6a5a984xxnpj8jiz86k6",
+      "depends": ["BiocBaseUtils", "BiocGenerics", "DropletUtils", "Matrix", "S4Vectors", "SingleCellExperiment", "SpatialExperiment", "SummarizedExperiment", "cli", "clue", "dplyr", "imager", "pkgcond", "readr", "rjson", "rlang", "spatialLIBD", "stringr", "tibble", "tidyr", "xml2"]
     },
     "vissE": {
       "name": "vissE",
@@ -17634,13 +17662,6 @@
       "version": "1.24.0",
       "sha256": "0h4cr7lrmbyx7kdj81s7ff75svr01rvzn54svqi93vjilawmpbm3",
       "depends": ["ComplexHeatmap", "DBI", "DT", "GenomicFeatures", "GenomicRanges", "IRanges", "MASS", "Rgraphviz", "S4Vectors", "SummarizedExperiment", "bigrquery", "car", "curatedTCGAData", "dplyr", "ggplot2", "ggpubr", "graph", "httr", "magrittr", "plyr", "rjson", "scales", "shiny"],
-      "broken": true
-    },
-    "BiocSet": {
-      "name": "BiocSet",
-      "version": "1.25.0",
-      "sha256": "1dgwdn9q4gll0drxlfr4ibmw7q6zfvm53g6dq4x1gsca8n1za73n",
-      "depends": ["AnnotationDbi", "BiocIO", "KEGGREST", "S4Vectors", "dplyr", "ontologyIndex", "plyr", "rlang", "tibble", "tidyr"],
       "broken": true
     },
     "BitSeq": {
@@ -19132,13 +19153,6 @@
       "version": "1.40.0",
       "sha256": "13qlm4smaafx1x78wn959wc1rm4wns7l6qgdmh1lg5khkrrh3x19",
       "depends": ["Biobase", "affy", "affyPLM", "preprocessCore"],
-      "broken": true
-    },
-    "RegEnrich": {
-      "name": "RegEnrich",
-      "version": "1.22.1",
-      "sha256": "0xj1vc3x6qr1bchbp3bmqyfas15b1k9k6rs04vkj0bf9sva6n71z",
-      "depends": ["BiocParallel", "BiocSet", "BiocStyle", "DESeq2", "DOSE", "S4Vectors", "SummarizedExperiment", "WGCNA", "dplyr", "enrichit", "fgsea", "ggplot2", "gson", "limma", "magrittr", "qvalue", "randomForest", "reshape2", "tibble"],
       "broken": true
     },
     "Repitools": {
@@ -20996,13 +21010,6 @@
       "depends": ["RBGL", "graph"],
       "broken": true
     },
-    "plaid": {
-      "name": "plaid",
-      "version": "1.0.1",
-      "sha256": "1q8ilvyn3gxl661y2ipgavds7qg1hc1rlcgqnkq0z1v37as5mzpg",
-      "depends": ["BiocSet", "GSVA", "Matrix", "MatrixGenerics", "SummarizedExperiment", "collapse", "fgsea", "matrixStats", "qlcMatrix"],
-      "broken": true
-    },
     "plateCore": {
       "name": "plateCore",
       "version": "1.28.0",
@@ -21428,13 +21435,6 @@
       "version": "1.18.2",
       "sha256": "0m2784x2ysp4mc7m8n8scpr1h38m3p9glcc5jd6cix55bh3yzykk",
       "depends": ["Biobase", "flowCore", "igraph"],
-      "broken": true
-    },
-    "sparrow": {
-      "name": "sparrow",
-      "version": "1.18.0",
-      "sha256": "0k4zy8ym825d1n2hbl83fdsv3v2bg1wiwd9phw9gjbx6a0jx5i7g",
-      "depends": ["BiocGenerics", "BiocParallel", "BiocSet", "ComplexHeatmap", "DelayedMatrixStats", "GSEABase", "Matrix", "babelgene", "checkmate", "circlize", "data_table", "edgeR", "ggplot2", "irlba", "limma", "plotly", "viridis"],
       "broken": true
     },
     "sparseDOSSA": {
