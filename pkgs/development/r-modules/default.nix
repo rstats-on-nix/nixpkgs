@@ -532,9 +532,6 @@ let
       pkg-config
     ];
     RcppZiggurat = [ pkgs.gsl ]; # for gsl-config
-    Rhdf5lib = with pkgs; [
-      cmake
-    ];
     Rhisat2 = [
       pkgs.which
       pkgs.hostname
@@ -1060,7 +1057,7 @@ let
       rustc
     ];
     rzmq = [ pkgs.pkg-config ];
-    s2 = [ pkgs.pkg-config ];
+    s2 = [ pkgs.pkg-config pkgs.cmake pkgs.which ];
     salso = with pkgs; [
       cargo
       rustc
@@ -1385,10 +1382,6 @@ let
       zlib
     ];
     Rglpk = [ pkgs.glpk ];
-    Rhdf5lib = with pkgs; [
-      curl
-      zlib
-    ];
     Rhpc = with pkgs; [
       # deps for `R CMD config --ldflags`
       bzip2
@@ -2579,6 +2572,7 @@ let
       let
         hdf5 = pkgs.hdf5.override {
           ros3Support = true;
+          apiVersion = "v114";
         };
       in
       old.Rhdf5lib.overrideAttrs (attrs: {
@@ -2587,6 +2581,15 @@ let
           pkgs.libaec
         ];
         patches = [ ./patches/Rhdf5lib.patch ];
+        # Skip building vendored HDF5/libaec and expose system hdf5 headers and settings instead
+        postPatch = ''
+          rm -rf configure inst/bin inst/cmake inst/include inst/lib
+        '';
+        postInstall = ''
+          ln -s ${lib.getDev hdf5}/include $out/library/Rhdf5lib/include
+          mkdir -p $out/library/Rhdf5lib/lib
+          ln -s ${lib.getLib hdf5}/lib/libhdf5.settings $out/library/Rhdf5lib/lib/libhdf5.settings
+        '';
         passthru.hdf5 = hdf5;
       });
 
