@@ -378,10 +378,6 @@ jobs:
         run: |
           curl -sL https://github.com/rstats-on-nix/nixpkgs/commit/862cb78b45d6bdadc2de279448dbd5199bfe10e0.diff | patch -p1 --ignore-whitespace || true
 
-      - name: Apply temporary fix for Rhdf5lib (use system hdf5 headers with v114 API)
-        run: |
-          curl -fsSL https://github.com/b-rodrigues/nixpkgs/commit/32245d8d737cdb4a1a02481cd33a9947e4ab2eba.patch | git apply || echo "Rhdf5lib patch failed or already applied"
-     
    #   - name: Commit intermediate changes before fixes cherry-pick
    #     run: |
    #       git add .
