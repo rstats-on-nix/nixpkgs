@@ -3,7 +3,7 @@
 fetchFromGitHub {
   owner = "CodeDownIO";
   repo = "General";
-  rev = "e088849bbd45ef9e129605703aea210390e90805";
-  sha256 = "sha256-3jwEy4x0iGS1kukayEEHPDNMaC/inw8AKZ8+HD/6RAg=";
+  rev = "2e8618fa814e6602c8c394fd1dc1491f5a3afadf";
+  sha256 = "1g9hdkr41f9cy3nmbjk4fpkryzqpsv890na1mav75xlldbp24ws9";
   # date = "2026-10-07T18:54:35+00:00";
 }

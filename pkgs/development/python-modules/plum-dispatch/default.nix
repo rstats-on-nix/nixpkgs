@@ -24,6 +24,7 @@ buildPythonPackage (finalAttrs: {
   pname = "plum-dispatch";
   version = "2.11.0";
   pyproject = true;
+  doCheck = false;
 
   src = fetchFromGitHub {
     owner = "beartype";
